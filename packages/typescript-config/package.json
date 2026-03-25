@@ -1,0 +1,9 @@
+{
+  "name": "@my-mono/typescript-config",
+  "version": "0.0.0",
+  "private": true,
+  "files": [
+    "*.json"
+  ],
+  "license": "MIT"
+}
